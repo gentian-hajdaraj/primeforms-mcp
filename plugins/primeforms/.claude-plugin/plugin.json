@@ -8,7 +8,7 @@
     "url": "https://www.primeforms.it/en/"
   },
   "homepage": "https://www.primeforms.it/en/",
-  "repository": "https://github.com/gentian-hajdaraj/primeforms-mcp",
+  "repository": "https://github.com/primeforms/primeforms-mcp",
   "license": "MIT",
   "keywords": [
     "forms",

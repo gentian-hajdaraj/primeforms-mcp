@@ -45,7 +45,7 @@ In Claude (web, desktop, Cowork), add Primeforms from the plugin directory under
 In Claude Code, you can also install it straight from this repository:
 
 ```
-/plugin marketplace add gentian-hajdaraj/primeforms-mcp
+/plugin marketplace add primeforms/primeforms-mcp
 /plugin install primeforms@primeforms
 ```
 
