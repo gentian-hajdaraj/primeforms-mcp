@@ -59,6 +59,7 @@ In Claude Code, you can also install it straight from this repository:
 - Website: https://www.primeforms.it/en/
 - Support chat: https://www.primeforms.it/en/support-chat/
 - MCP documentation: https://www.primeforms.it/en/mcp-server/
+- MCP Registry: `it.primeforms/primeforms` ([GitHub MCP Registry](https://github.com/mcp/it.primeforms/primeforms))
 
 ## License
 
