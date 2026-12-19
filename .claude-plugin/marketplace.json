@@ -1,0 +1,17 @@
+{
+  "name": "primeforms",
+  "owner": {
+    "name": "Primeforms",
+    "url": "https://www.primeforms.it/"
+  },
+  "metadata": {
+    "description": "Official Primeforms plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "primeforms",
+      "source": "./plugins/primeforms",
+      "description": "Create AI-generated online forms in your Primeforms account, browse existing forms and prepare WordPress embeds, directly from Claude."
+    }
+  ]
+}
