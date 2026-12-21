@@ -10,13 +10,18 @@ Primeforms is an AI-powered online form builder. Its hosted Model Context Protoc
 | `list_forms` | Browse forms in the connected account. |
 | `get_form` | Retrieve metadata for an existing form. |
 | `create_ai_form` | Generate a private form draft from a natural-language request. |
+| `prepare_wordpress_embed` | Gutenberg shortcode block for an active public form; read-only, changes no WordPress page. |
+| `list_wordpress_sites` | WordPress sites linked to your account by their administrators; read-only. |
+| `prepare_wordpress_draft_insertion` | Administrator review link to insert a public form into a WordPress draft page; nothing is written until the administrator confirms in WordPress. |
+| `link_wordpress_site` | Completes a site link started by a WordPress administrator from the Primeforms WordPress plugin. |
+| `unlink_wordpress_site` | Removes a site link from your account; does not modify WordPress pages. |
 
 Form creation is subject to account permissions, quotas and available AI credits. Review and edit drafts in Primeforms before publishing them.
 
 ## Connect
 
 - **Transport:** Streamable HTTP
-- **Endpoint:** `https://primeforms-mcp-bridge.polished-dust-5ee4.workers.dev/mcp`
+- **Endpoint:** `https://mcp.primeforms.it/mcp`
 - **Authentication:** OAuth 2.1 using your Primeforms account
 - **Registry name:** `it.primeforms/primeforms`
 
@@ -29,7 +34,7 @@ For VS Code with MCP support, the following configuration can be used in `.vscod
   "servers": {
     "primeforms": {
       "type": "http",
-      "url": "https://primeforms-mcp-bridge.polished-dust-5ee4.workers.dev/mcp"
+      "url": "https://mcp.primeforms.it/mcp"
     }
   }
 }
