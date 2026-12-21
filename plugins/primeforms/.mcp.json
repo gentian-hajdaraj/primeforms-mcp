@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "primeforms": {
+      "type": "http",
+      "url": "https://mcp.primeforms.it/mcp"
+    }
+  }
+}

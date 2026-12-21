@@ -1,0 +1,22 @@
+{
+  "name": "primeforms",
+  "displayName": "Primeforms",
+  "version": "0.1.0",
+  "description": "Create AI-generated online forms in your Primeforms account, browse existing forms and prepare WordPress embeds, directly from Claude.",
+  "author": {
+    "name": "Primeforms",
+    "url": "https://www.primeforms.it/en/"
+  },
+  "homepage": "https://www.primeforms.it/en/",
+  "repository": "https://github.com/primeforms/primeforms-mcp",
+  "license": "MIT",
+  "keywords": [
+    "forms",
+    "form-builder",
+    "lead-generation",
+    "surveys",
+    "wordpress",
+    "marketing"
+  ],
+  "privacyPolicyUrl": "https://www.primeforms.it/en/privacy-policy/"
+}
