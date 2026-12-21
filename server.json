@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://primeforms-mcp-bridge.polished-dust-5ee4.workers.dev/mcp"
+      "url": "https://mcp.primeforms.it/mcp"
     }
   ]
 }
